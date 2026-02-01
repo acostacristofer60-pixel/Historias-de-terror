@@ -1,0 +1,37 @@
+body {
+    /* Va de un gris oscuro a un rojo sangre */
+    background: linear-gradient(#800F0F, #522323);
+    height: 100vh; /* Esto asegura que el fondo cubra toda la pantalla */
+    margin: 0;
+}
+
+p {
+ color: #B3B3B3;
+}
+
+h1 {
+ color: #DE4747;
+ text-shadow: 3px 3px 4px #000000;
+ font-size: 50px;
+}
+
+h2 {
+ color: #DE4747;
+}
+
+#k {
+ font-size: 20px;
+}
+
+/* Estado inicial: invisible y un poco más abajo */
+.oculto {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 1s ease-out;
+}
+
+/* Clase que JS activará */
+.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
